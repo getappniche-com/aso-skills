@@ -31,7 +31,7 @@ steps with explicit MCP tool calls) → `## Output` (exact format) →
 ## Data access
 
 Live data comes from the hosted MCP server `https://api.getappniche.com/mcp`
-(Streamable HTTP, `Authorization: Bearer <key>`) — seven tools, credit-metered;
+(Streamable HTTP, `Authorization: Bearer <key>`) — eleven read-only tools, credit-metered;
 see README. Without it, skills fall back to reasoning from public store pages
 and must say so explicitly.
 
@@ -39,7 +39,7 @@ and must say so explicitly.
 
 - English, confident tone; figures are rounded ("~$40K/mo"), never
   false-precision.
-- Only reference the seven real tools — never invent endpoints.
+- Only reference tools the server actually lists (see README) — never invent endpoints.
 - Keep credit budgets in guardrails accurate (search_apps and get_app_reviews: 1 credit per row
   returned; detail, historicals, timeline: 1 per call; keyword scoring: 10 per keyword).
 - Run `./validate-skills.sh` before committing.
